@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(pip3 install *)",
+      "Bash(/Users/skylor/Library/Python/3.9/bin/flask run *)",
+      "Bash(echo \"PID: $!\")",
+      "Bash(curl -s http://localhost:5000/)",
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "WebFetch(domain:www.tks.world)",
+      "Bash(pkill -f \"flask run\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5000/)",
+      "Bash(curl -s http://localhost:5000/chat -X POST -H \"Content-Type: application/json\" -d '{\"messages\":[{\"role\":\"user\",\"content\":\"Begin the interview.\"}]}')",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\('OK' if 'reply' in d else d\\)\")",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\('OK:', d.get\\('reply',''\\)[:80] if 'reply' in d else d\\)\")",
+      "Bash(python3 -c \"from dotenv import load_dotenv; import os; load_dotenv\\('.env'\\); print\\(repr\\(os.environ.get\\('ANTHROPIC_API_KEY', 'NOT FOUND'\\)[:20]\\)\\)\")",
+      "Bash(xxd \"/Users/skylor/Desktop/TKS AI Coach/.env\")",
+      "Bash(python3 -c ' *)",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\('OK:', d.get\\('reply',''\\)[:80] if 'reply' in d else 'ERROR:', d\\)\")",
+      "Bash(echo \"Server PID: $!\")",
+      "WebFetch(domain:tksworld.notion.site)",
+      "Bash(gh --version)",
+      "Bash(git --version)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}
